@@ -1,0 +1,31 @@
+{
+  "name": "serwer",
+  "version": "1.0.0",
+  "main": "serwer.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon serwer.js",
+    "start": "node serwer.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.20.1",
+    "nodemailer": "^7.0.11",
+    "pdfkit": "^0.17.2",
+    "puppeteer": "^24.31.0",
+    "qrcode": "^1.5.4",
+    "stripe": "^20.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
